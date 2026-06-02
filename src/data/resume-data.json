@@ -1,0 +1,266 @@
+{
+  "personal": {
+    "name": "Prince Kumar Singh",
+    "firstName": "Prince",
+    "title": "Full-Stack Developer & AI Engineer",
+    "tagline": "I build intelligent systems that scale.",
+    "bio": "Full-stack developer and AI/ML engineer who doesn't just write code — I build systems that think, scale, and deliver measurable impact. From fine-tuning LLMs on AWS SageMaker to architecting production React/Node applications, I bridge the gap between cutting-edge AI and real-world software.",
+    "location": "Kakinada, AP, India",
+    "email": "princesingh88355@gmail.com",
+    "phone": "+91 8102013102",
+    "github": "https://github.com/Singh543214",
+    "linkedin": "https://linkedin.com/in/prince-kumar-singh-b12345",
+    "resumeUrl": "/resume.pdf",
+    "openToWork": true
+  },
+  "stats": [
+    { "label": "CGPA", "value": "8.82", "suffix": "/10", "description": "Academic Excellence" },
+    { "label": "Problems Solved", "value": "450", "suffix": "+", "description": "LeetCode + GFG" },
+    { "label": "Cost Reduction", "value": "60", "suffix": "%", "description": "AI Infrastructure" },
+    { "label": "CodeChef", "value": "2", "suffix": "★", "description": "Competitive Rating" }
+  ],
+  "differentiation": [
+    {
+      "emoji": "🤖",
+      "title": "AI + Web Rare Combo",
+      "description": "Fine-tuned LLMs on SageMaker AND ships production React/Node apps. Most engineers do one."
+    },
+    {
+      "emoji": "📊",
+      "title": "Impact-Driven Builder",
+      "description": "60% cost reduction, 40% speed improvement. Every project has measurable outcomes."
+    },
+    {
+      "emoji": "☁️",
+      "title": "Enterprise-Grade",
+      "description": "AWS SageMaker, Twilio, Docker, GitHub Actions. Production tooling from day one."
+    },
+    {
+      "emoji": "🧠",
+      "title": "Deep Algorithmic Foundation",
+      "description": "CodeChef 2★, 450+ solves. Writes code that's not just working — it's optimal."
+    }
+  ],
+  "skills": [
+    {
+      "category": "Languages",
+      "color": "#6366F1",
+      "items": [
+        { "name": "Python", "level": 92 },
+        { "name": "JavaScript", "level": 88 },
+        { "name": "C++", "level": 90 },
+        { "name": "Java", "level": 75 },
+        { "name": "C", "level": 70 }
+      ]
+    },
+    {
+      "category": "AI / ML",
+      "color": "#8B5CF6",
+      "items": [
+        { "name": "LLMs", "level": 90 },
+        { "name": "RAG Pipelines", "level": 92 },
+        { "name": "Fine-tuning (QLoRA)", "level": 85 },
+        { "name": "ChromaDB", "level": 88 },
+        { "name": "FastAPI", "level": 82 },
+        { "name": "NumPy / Pandas", "level": 85 }
+      ]
+    },
+    {
+      "category": "Frontend",
+      "color": "#06B6D4",
+      "items": [
+        { "name": "React.js", "level": 88 },
+        { "name": "Tailwind CSS", "level": 90 },
+        { "name": "HTML5 / CSS3", "level": 92 },
+        { "name": "TypeScript", "level": 78 }
+      ]
+    },
+    {
+      "category": "Backend",
+      "color": "#10B981",
+      "items": [
+        { "name": "Node.js", "level": 85 },
+        { "name": "Express.js", "level": 85 },
+        { "name": "MongoDB", "level": 82 },
+        { "name": "REST APIs", "level": 90 },
+        { "name": "SQL / PL-SQL", "level": 72 }
+      ]
+    },
+    {
+      "category": "Cloud & DevOps",
+      "color": "#F59E0B",
+      "items": [
+        { "name": "AWS SageMaker", "level": 80 },
+        { "name": "AWS S3", "level": 82 },
+        { "name": "Docker", "level": 72 },
+        { "name": "Git / GitHub", "level": 92 },
+        { "name": "GitHub Actions", "level": 75 }
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "ai-admission-agent",
+      "title": "AI Admission Counseling Agent",
+      "subtitle": "Production B2B AI Voice System",
+      "description": "Autonomous AI voice calling agent conducting outbound admission counseling in 3 languages — replacing manual calling teams at enterprise scale.",
+      "longDescription": "Indian colleges relied entirely on manual calling teams, creating severe scaling limitations. I designed a novel RAG-only fine-tuning architecture: LLaMA 3.1 8B fine-tuned via QLoRA on AWS SageMaker for conversational style, while ChromaDB-backed RAG handles all factual retrieval — eliminating hallucinations while maintaining natural dialogue across a 13-step counseling flow.",
+      "techStack": ["Python", "LLaMA 3.1 8B", "QLoRA", "ChromaDB", "FastAPI", "Twilio", "AWS SageMaker", "faster-whisper", "Kokoro-82M"],
+      "metrics": [
+        { "label": "Cost Reduction", "value": "60%", "sub": "vs API alternatives" },
+        { "label": "Languages", "value": "3", "sub": "EN · HI · TE" },
+        { "label": "Training Data", "value": "2,250+", "sub": "Synthetic convos" },
+        { "label": "Caller Personas", "value": "15", "sub": "Across 13 steps" }
+      ],
+      "challenges": [
+        "Balancing fine-tuning vs RAG — fine-tuning facts causes hallucinations",
+        "Real-time STT→LLM→TTS pipeline under 2-second latency",
+        "Multilingual embeddings for 3 distinct languages"
+      ],
+      "solutions": [
+        "RAG-only fine-tuning: style via QLoRA, facts via ChromaDB retrieval",
+        "Streaming pipeline with faster-whisper STT + Kokoro-82M TTS",
+        "Separate embedding spaces via nomic-embed-text + Ollama"
+      ],
+      "github": "https://github.com/Singh543214/AI-Admission-Counseling-Agent",
+      "liveUrl": null,
+      "featured": true,
+      "type": "AI / ML",
+      "duration": "Apr 2026 – May 2026",
+      "gradient": "linear-gradient(135deg, #7C3AED 0%, #9333EA 45%, #4338CA 100%)"
+    },
+    {
+      "id": "tripnest",
+      "title": "TripNest",
+      "subtitle": "Intelligent Travel Planning Web App",
+      "description": "Full-featured travel application consolidating Google Maps, Places, Directions, Translation, and Currency APIs into a single seamless planning experience.",
+      "longDescription": "Travel planning across multiple disconnected platforms was fragmented and inefficient. TripNest unifies 5 Google APIs into a cohesive experience featuring drag-and-drop itinerary building, intelligent nearby place discovery, and optimized route suggestions — all behind a Figma-designed responsive interface.",
+      "techStack": ["JavaScript", "React.js", "Google Maps API", "Places API", "Directions API", "Translation API", "Currency API", "Figma"],
+      "metrics": [
+        { "label": "Speed Improvement", "value": "40%", "sub": "Faster trip planning" },
+        { "label": "APIs Unified", "value": "5", "sub": "Google APIs" },
+        { "label": "Core Features", "value": "4+", "sub": "Map, drag-drop, routes" }
+      ],
+      "challenges": [
+        "Normalizing 5 different Google API response formats into unified state",
+        "Drag-and-drop itinerary with real-time route recalculation"
+      ],
+      "solutions": [
+        "Unified API abstraction layer with normalized place/route models",
+        "Optimistic UI updates with background route recalculation on drop"
+      ],
+      "github": "https://github.com/Singh543214/Trip-Nest",
+      "liveUrl": null,
+      "featured": true,
+      "type": "Full-Stack",
+      "duration": "Jun 2025 – Aug 2025",
+      "gradient": "linear-gradient(135deg, #06B6D4 0%, #3B82F6 50%, #4338CA 100%)"
+    }
+  ],
+  "experience": [
+    {
+      "company": "Technical Hub",
+      "role": "Full-Stack Development Trainee",
+      "duration": "Jun 2025 – Aug 2025",
+      "type": "Internship",
+      "highlights": [
+        "Developed and deployed 3+ full-stack web apps using React.js, Node.js, Express.js, MongoDB",
+        "Collaborated in Agile team — code reviews, sprint planning, iterative feature delivery",
+        "Integrated third-party APIs with MongoDB CRUD; hands-on GitHub workflow at team scale"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "Aditya College of Engineering and Technology",
+      "degree": "B.Tech — Computer Science & Engineering",
+      "duration": "Aug 2023 – Present",
+      "location": "Surampalem, AP,533437",
+      "cgpa": 8.82,
+      "current": true
+    }
+  ],
+  "certifications": [
+    { "title": "Java Certified Foundations Associate", "issuer": "Oracle", "color": "#F89820" },
+    { "title": "Foundation Certification", "issuer": "GitHub", "color": "#E6EDF3" },
+    { "title": "Associate Developer Certification", "issuer": "MongoDB", "color": "#47A248" }
+  ],
+  "codingProfiles": [
+    {
+      "platform": "CodeChef",
+      "stats": "2★ Rated",
+      "detail": "Competitive Programmer",
+      "url": "https://www.codechef.com/users/prince543214",
+      "color": "#5B4638"
+    },
+    {
+      "platform": "LeetCode",
+      "stats": "450+ Solves",
+      "detail": "Problem Solver",
+      "url": "https://leetcode.com/prince543214",
+      "color": "#FFA116"
+    },
+    {
+      "platform": "GeeksForGeeks",
+      "stats": "Active",
+      "detail": "DSA Practice",
+      "url": "https://auth.geeksforgeeks.org/user/prince543214",
+      "color": "#2F8D46"
+    }
+  ],
+  "aiArchitecture": {
+    "title": "RAG-Only Fine-Tuning Architecture",
+    "subtitle": "How the AI Admission Counseling Agent works under the hood",
+    "keyInsight": "Fine-tuning teaches conversational style; RAG retrieves all facts. Hallucinations eliminated.",
+    "pipeline": [
+      { "id": "call", "label": "Phone Call", "sub": "Twilio telephony", "color": "#EF4444", "x": 0 },
+      { "id": "stt", "label": "Speech → Text", "sub": "faster-whisper STT", "color": "#F59E0B", "x": 1 },
+      { "id": "embed", "label": "Embedding", "sub": "nomic-embed-text via Ollama", "color": "#8B5CF6", "x": 2 },
+      { "id": "rag", "label": "RAG Retrieval", "sub": "ChromaDB vector search", "color": "#6366F1", "x": 3 },
+      { "id": "llm", "label": "LLaMA 3.1 8B", "sub": "QLoRA fine-tuned on SageMaker", "color": "#06B6D4", "x": 4 },
+      { "id": "tts", "label": "Text → Speech", "sub": "Kokoro-82M TTS", "color": "#10B981", "x": 5 },
+      { "id": "response", "label": "Voice Response", "sub": "Twilio delivery", "color": "#EF4444", "x": 6 }
+    ],
+    "languages": ["English", "Hindi", "Telugu"],
+    "trainedOn": "2,250+ synthetic multilingual conversations",
+    "personas": 15,
+    "steps": 13
+  },
+  "recruiterSummary": {
+    "headline": "Why Hire Prince?",
+    "topLine": "A rare engineer who builds production AI systems AND full-stack web applications — at student level.",
+    "strengths": [
+      {
+        "icon": "⚡",
+        "title": "Rare Stack Combo",
+        "detail": "Fine-tuned LLMs on AWS SageMaker AND shipped full-stack React/Node apps. Most engineers do one. Prince does both."
+      },
+      {
+        "icon": "📊",
+        "title": "Measurable Impact",
+        "detail": "60% cost reduction on AI infrastructure. 40% planning speed improvement. Numbers, not just features."
+      },
+      {
+        "icon": "☁️",
+        "title": "Enterprise-Ready",
+        "detail": "AWS SageMaker, Twilio, Docker, GitHub Actions — production-grade tooling from day one."
+      },
+      {
+        "icon": "🧠",
+        "title": "Algorithmic Depth",
+        "detail": "CodeChef 2★, 450+ solves. Writes code that's not just working — it's optimal."
+      },
+      {
+        "icon": "🚀",
+        "title": "Steep Growth Curve",
+        "detail": "Second-year CS student with production AI deployments. The trajectory is clear."
+      },
+      {
+        "icon": "🌐",
+        "title": "Multilingual AI",
+        "detail": "Built AI for 3 languages: English, Hindi, Telugu. Understands NLP challenges at depth."
+      }
+    ],
+    "closingLine": "Hire Prince before your competitors do."
+  }
+}
